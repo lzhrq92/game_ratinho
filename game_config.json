@@ -1,0 +1,25 @@
+{
+  "qualidade_grafica": "media",
+  "efeitos_sonoros": true,
+  "musica": true,
+  "volume_som": 0.8,
+  "volume_musica": 0.5,
+  "fullscreen": false,
+  "fps_limit": 60,
+  "controles": {
+    "cima": "w",
+    "baixo": "s",
+    "esquerda": "a",
+    "direita": "d",
+    "alternativo_cima": "up",
+    "alternativo_baixo": "down",
+    "alternativo_esquerda": "left",
+    "alternativo_direita": "right"
+  },
+  "estatisticas": {
+    "jogos_jogados": 9,
+    "nivel_maximo_alcancado": 19,
+    "tempo_total_jogado": 2144.693785905838,
+    "queijos_coletados_total": 518
+  }
+}
